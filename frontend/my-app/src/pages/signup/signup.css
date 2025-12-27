@@ -1,0 +1,160 @@
+/* Signup Form Custom Styles */
+
+/* Input Focus Effects */
+.p-inputtext:focus {
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1) !important;
+}
+
+/* Password Input Styling */
+.p-password input {
+  width: 100% !important;
+}
+
+.p-password-panel {
+  border-radius: 12px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Calendar Styling */
+.p-calendar .p-inputtext {
+  border-radius: 12px !important;
+  border: 2px solid #e2e8f0 !important;
+  padding: 0.75rem !important;
+  font-size: 1rem !important;
+}
+
+.p-calendar .p-inputtext:focus {
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1) !important;
+}
+
+.p-datepicker {
+  border-radius: 12px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.p-datepicker table td > span:hover {
+  background: #667eea !important;
+  color: white !important;
+}
+
+.p-datepicker table td.p-datepicker-today > span {
+  background: #764ba2 !important;
+  color: white !important;
+}
+
+/* File Upload Styling */
+.p-fileupload-choose {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border: none !important;
+  padding: 0.75rem 2rem !important;
+  font-size: 1rem !important;
+  border-radius: 12px !important;
+  transition: all 0.3s !important;
+}
+
+.p-fileupload-choose:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4) !important;
+}
+
+/* Button Hover Effects */
+.p-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6) !important;
+}
+
+/* Smooth Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.card {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Input Icons */
+.pi {
+  vertical-align: middle;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .p-card {
+    margin: 1rem;
+  }
+}
+
+/* Password Strength Meter */
+.p-password-meter {
+  border-radius: 8px !important;
+}
+
+/* Custom Scrollbar for Calendar */
+.p-datepicker::-webkit-scrollbar {
+  width: 8px;
+}
+
+.p-datepicker::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.p-datepicker::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 10px;
+}
+
+.p-datepicker::-webkit-scrollbar-thumb:hover {
+  background: #764ba2;
+}
+
+/* Form Field Transitions */
+input, .p-inputtext, .p-calendar, .p-password {
+  transition: all 0.3s ease !important;
+}
+
+/* Error State Styling */
+.p-invalid {
+  border-color: #e53e3e !important;
+}
+
+.p-invalid:focus {
+  box-shadow: 0 0 0 3px rgba(229, 62, 62, 0.1) !important;
+}
+
+/* Success Message Styling */
+.success-message {
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+  color: white;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-top: 1rem;
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Loading State */
+.p-button-loading {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
